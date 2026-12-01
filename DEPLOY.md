@@ -2,21 +2,26 @@
 
 Репозиторий: https://github.com/savva643/pvz-raffle-bot (приватный)
 
-## Вариант A — GitHub-деплой (рекомендую)
+## Вариант A — FadeHost (рекомендую: бесплатно НАВСЕГДА, без карты, без продлений)
 
-1. Регистрируешься на одном из сервисов (email, без карты):
-   - https://fadehost.com — 1 бесплатный бот, деплой из GitHub
-   - https://bothost.com — 1 бесплатный бот
-   - https://botkeep.com — до 4 приложений
-2. Подключаешь GitHub-аккаунт → выбираешь репо `pvz-raffle-bot` → Deploy.
-3. В env-переменных добавляешь:
-   - `BOT_TOKEN` = токен из @BotFather
+1. https://fadehost.com → регистрация (только email).
+2. Панель → **Apps → Host something → Telegram bot**.
+3. Выбери деплой из **GitHub** → подключи аккаунт → репо `pvz-raffle-bot`.
+   (или загрузи файлы вручную: `main.py`, `bot.py`, `requirements.txt`)
+4. Env-переменные:
+   - `TELEGRAM_BOT_TOKEN` = токен из @BotFather
    - `ADMIN_IDS` = `1147096956`
-4. Start → через минуту проверяешь `/start` в @Oz0nwbmon_bot.
+5. Deploy → бот онлайн 24/7, при крэше рестартует сам.
 
-## Вариант B — Pella (без GitHub)
+## Вариант B — другие бесплатные навсегда (тоже без карты)
 
-https://pella.app → Sign up → New Bot → Python → загружаешь `main.py`, `bot.py`, `requirements.txt` → те же env-переменные → Start.
+- https://wickedhost.net — Free план £0 forever, 256 MB, Python
+- https://ethiodeploy.com — Free план, Background Worker не спит
+- https://ravenhost.space — free tier permanent, вход через Discord
+
+## Вариант C — Pella / Bothost / Botkeep / FreeBot.host
+
+Работают, но у Pella сервер живёт ~2 дня (надо продлевать), у FreeBot — реклама раз в день.
 
 ## Если Pella не подойдёт — запасные варианты (тоже без карты)
 
