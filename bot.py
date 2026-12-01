@@ -17,7 +17,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "")
+BOT_TOKEN = os.getenv("BOT_TOKEN") or os.getenv("TELEGRAM_BOT_TOKEN", "")
 ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip()}
 CODE_PREFIX = os.getenv("CODE_PREFIX", "PVZ")
 TICKET_PRICE = int(os.getenv("TICKET_PRICE", "5000"))
