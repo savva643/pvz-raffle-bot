@@ -1,25 +1,22 @@
-# Деплой на Pella (бесплатно, без карты)
+# Деплой бота (бесплатно, без карты)
 
-## Шаг 1 — аккаунт (2 мин)
+Репозиторий: https://github.com/savva643/pvz-raffle-bot (приватный)
 
-1. https://pella.app → Sign up (email + пароль, без карты).
+## Вариант A — GitHub-деплой (рекомендую)
 
-## Шаг 2 — создать бота
-
-1. В панели → **Create Server / New Bot**
-2. Язык: **Python**
-3. Загрузить файлы из этой папки:
-   - `main.py`
-   - `bot.py`
-   - `requirements.txt`
-4. Environment variables:
+1. Регистрируешься на одном из сервисов (email, без карты):
+   - https://fadehost.com — 1 бесплатный бот, деплой из GitHub
+   - https://bothost.com — 1 бесплатный бот
+   - https://botkeep.com — до 4 приложений
+2. Подключаешь GitHub-аккаунт → выбираешь репо `pvz-raffle-bot` → Deploy.
+3. В env-переменных добавляешь:
    - `BOT_TOKEN` = токен из @BotFather
    - `ADMIN_IDS` = `1147096956`
+4. Start → через минуту проверяешь `/start` в @Oz0nwbmon_bot.
 
-## Шаг 3 — запуск
+## Вариант B — Pella (без GitHub)
 
-Нажми **Start/Deploy**. Через ~1 минуту бот онлайн.
-Проверка: напиши боту `/start` в Telegram.
+https://pella.app → Sign up → New Bot → Python → загружаешь `main.py`, `bot.py`, `requirements.txt` → те же env-переменные → Start.
 
 ## Если Pella не подойдёт — запасные варианты (тоже без карты)
 
